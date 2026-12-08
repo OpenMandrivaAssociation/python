@@ -111,8 +111,8 @@ Name:		python
 #		* python-fastjsonschema
 #		* python-poetry
 #	* rebuild mock
-Version:	3.15.2
-Release:	%{?pre:0.%{pre}.}2
+Version:	3.15.3
+Release:	%{?pre:0.%{pre}.}1
 License:	Modified CNRI Open Source License
 Group:		Development/Python
 Url:		https://www.python.org/
