@@ -147,7 +147,6 @@ BuildRequires:	valgrind-devel
 %endif
 BuildConflicts:	python-pyxml
 %ifnarch %{riscv}
-BuildRequires:	clang
 BuildRequires:	llvm-bolt
 %endif
 Requires:	%{libname} = %{EVRD}
